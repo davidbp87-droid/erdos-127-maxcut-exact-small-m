@@ -1,0 +1,7 @@
+MILP MaxCut agrees on all 62 certificates
+m=8: cutting-plane infeasibility confirmed (4 iterations, 4 cuts)
+m=17: cutting-plane infeasibility confirmed (10 iterations, 10 cuts)
+m=19: cutting-plane infeasibility confirmed (4 iterations, 4 cuts)
+m=26: cutting-plane infeasibility confirmed (25 iterations, 25 cuts)
+m=30: cutting-plane infeasibility confirmed (17 iterations, 17 cuts)
+PASS

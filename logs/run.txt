@@ -1,0 +1,23 @@
+candidates 6962
+m=8 lb=5 construction=6 N=5 dual=None proved=True t=5s
+m=17 lb=10 construction=11 N=7 dual=None proved=True t=5s
+m=19 lb=11 construction=12 N=7 dual=None proved=True t=5s
+m=26 lb=15 construction=16 N=9 dual=None proved=True t=6s
+m=30 lb=17 construction=18 N=9 dual=None proved=True t=6s
+m=32 lb=18 construction=19 N=9 dual=None proved=True t=6s
+m=33 lb=19 construction=20 N=11 dual=None proved=True t=11s
+m=34 lb=19 construction=20 N=9 dual=None proved=True t=11s
+m=41 lb=23 construction=24 N=11 dual=None proved=True t=13s
+m=43 lb=24 construction=25 N=11 dual=None proved=True t=15s
+m=47 lb=26 construction=27 N=11 dual=None proved=True t=16s
+m=49 lb=27 construction=28 N=11 dual=None proved=True t=17s
+m=50 lb=28 construction=29 N=13 dual=None proved=True t=61s
+m=51 lb=28 construction=29 N=11 dual=None proved=True t=62s
+m=52 lb=29 construction=30 N=13 dual=None proved=True t=90s
+m=53 lb=29 construction=30 N=11 dual=None proved=True t=90s
+m=60 lb=33 construction=34 N=13 dual=None proved=True t=103s
+m=62 lb=34 construction=35 N=13 dual=None proved=True t=115s
+exact m: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62]
+g values: [1, 2, 2, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8, 9, 9, 10, 11, 11, 12, 12, 12, 13, 14, 14, 15, 16, 16, 16, 17, 18, 18, 19, 20, 20, 20, 20, 21, 22, 22, 23, 24, 24, 25, 25, 25, 26, 27, 27, 28, 29, 29, 30, 30, 30, 30, 31, 32, 32, 33, 34, 34, 35]
+brackets: []
+total time 115s
