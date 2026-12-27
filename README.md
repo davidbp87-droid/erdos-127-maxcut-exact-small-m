@@ -111,3 +111,12 @@ Signed David Balsa <davidbp87@gmail.com>. Publication consent: yes.
 The work was carried out by an AI agent (Muse (Meta) Spark 1.3) at
 David Balsa's direction; he authorised it and its publication but has
 not personally checked the mathematics. Not human peer reviewed.
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission 8kia4y: VERIFIED)
+
+All 62 graphs have the stated maximum cut. The reviewer identifies the
+weak point, already declared above: the 18 lower bounds trust a
+floating-point solver (HiGHS MILP infeasibility, status 2). SAT
+infeasibility proofs with a checked certificate would make them solid
+where the instances are small enough; no such certificates are claimed
+here. Still finite/partial, no prize.
